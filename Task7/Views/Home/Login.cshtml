@@ -1,0 +1,48 @@
+﻿@model Task7.Models.User
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Вход в учётную запись</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="~/Content/Styles.css" />
+    <style>
+        body {
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="panel-success">
+        <div class="panel-body">
+            @using (Html.BeginForm())
+            {
+
+                @Html.ValidationSummary()
+                <div class="form-group">
+                    <label1>E-mail:</label1>
+                    @Html.TextBoxFor(x => x.Email, new { @class = "form-control" })
+                </div>
+                <div class="form-group">
+                    <label1>Пароль:</label1>
+                    @Html.TextBoxFor(x => x.Password, new { @class = "form-control" })
+                </div>
+
+                <center><h5 class="validation-summary-errors">@ViewBag.Error</h5></center>
+
+                <br>
+                <br />
+
+                <div class="text-center"> <input type="submit" value="Войти" class="btn btn-success" /></div>
+            }
+        </div>
+        </div>
+</body>
+</html>

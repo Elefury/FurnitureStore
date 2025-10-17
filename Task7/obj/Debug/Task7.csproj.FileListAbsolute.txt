@@ -1,0 +1,390 @@
+D:\ASP\Task7\Task7\bin\Task7.dll.config
+D:\ASP\Task7\Task7\bin\Task7.dll
+D:\ASP\Task7\Task7\bin\Task7.pdb
+D:\ASP\Task7\Task7\bin\roslyn\csc.exe
+D:\ASP\Task7\Task7\bin\roslyn\csc.exe.config
+D:\ASP\Task7\Task7\bin\roslyn\csc.rsp
+D:\ASP\Task7\Task7\bin\roslyn\csi.exe
+D:\ASP\Task7\Task7\bin\roslyn\csi.exe.config
+D:\ASP\Task7\Task7\bin\roslyn\csi.rsp
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.Managed.Core.targets
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\ASP\Task7\Task7\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.AppContext.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Collections.Immutable.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Console.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Globalization.Calendars.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.IO.Compression.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.IO.FileSystem.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Net.Http.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Net.Sockets.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Reflection.Metadata.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.ValueTuple.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Xml.XmlDocument.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Xml.XPath.dll
+D:\ASP\Task7\Task7\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\ASP\Task7\Task7\bin\roslyn\vbc.exe
+D:\ASP\Task7\Task7\bin\roslyn\vbc.exe.config
+D:\ASP\Task7\Task7\bin\roslyn\vbc.rsp
+D:\ASP\Task7\Task7\bin\roslyn\VBCSCompiler.exe
+D:\ASP\Task7\Task7\bin\roslyn\VBCSCompiler.exe.config
+D:\ASP\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\ASP\Task7\Task7\bin\Microsoft.Web.Infrastructure.dll
+D:\ASP\Task7\Task7\bin\System.Web.Helpers.dll
+D:\ASP\Task7\Task7\bin\System.Web.Mvc.dll
+D:\ASP\Task7\Task7\bin\System.Web.Razor.dll
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.Deployment.dll
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.dll
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.Razor.dll
+D:\ASP\Task7\Task7\bin\System.Web.Razor.xml
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.xml
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.Deployment.xml
+D:\ASP\Task7\Task7\bin\System.Web.Webpages.Razor.xml
+D:\ASP\Task7\Task7\bin\System.Web.Helpers.xml
+D:\ASP\Task7\Task7\bin\System.Web.Mvc.xml
+D:\ASP\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\ASP\Task7\Task7\bin\ru\System.Web.Razor.resources.dll
+D:\ASP\Task7\Task7\bin\ru\System.Web.Webpages.resources.dll
+D:\ASP\Task7\Task7\bin\ru\System.Web.Webpages.Deployment.resources.dll
+D:\ASP\Task7\Task7\bin\ru\System.Web.Webpages.Razor.resources.dll
+D:\ASP\Task7\Task7\bin\ru\System.Web.Helpers.resources.dll
+D:\ASP\Task7\Task7\bin\ru\System.Web.Mvc.resources.dll
+D:\ASP\Task7\Task7\obj\Debug\Task7.csproj.AssemblyReference.cache
+D:\ASP\Task7\Task7\obj\Debug\Task7.csproj.CoreCompileInputs.cache
+D:\ASP\Task7\Task7\obj\Debug\Task7.csproj.CopyComplete
+D:\ASP\Task7\Task7\obj\Debug\Task7.dll
+D:\ASP\Task7\Task7\obj\Debug\Task7.pdb
+C:\Denis\Task7\Task7\bin\Task7.dll.config
+C:\Denis\Task7\Task7\bin\Task7.dll
+C:\Denis\Task7\Task7\bin\Task7.pdb
+C:\Denis\Task7\Task7\bin\roslyn\csc.exe
+C:\Denis\Task7\Task7\bin\roslyn\csc.exe.config
+C:\Denis\Task7\Task7\bin\roslyn\csc.rsp
+C:\Denis\Task7\Task7\bin\roslyn\csi.exe
+C:\Denis\Task7\Task7\bin\roslyn\csi.exe.config
+C:\Denis\Task7\Task7\bin\roslyn\csi.rsp
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Denis\Task7\Task7\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.AppContext.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Collections.Immutable.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Console.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Globalization.Calendars.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.IO.Compression.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.IO.FileSystem.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Net.Http.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Net.Sockets.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Reflection.Metadata.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.ValueTuple.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Xml.XPath.dll
+C:\Denis\Task7\Task7\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Denis\Task7\Task7\bin\roslyn\vbc.exe
+C:\Denis\Task7\Task7\bin\roslyn\vbc.exe.config
+C:\Denis\Task7\Task7\bin\roslyn\vbc.rsp
+C:\Denis\Task7\Task7\bin\roslyn\VBCSCompiler.exe
+C:\Denis\Task7\Task7\bin\roslyn\VBCSCompiler.exe.config
+C:\Denis\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Denis\Task7\Task7\bin\Microsoft.Web.Infrastructure.dll
+C:\Denis\Task7\Task7\bin\System.Web.Helpers.dll
+C:\Denis\Task7\Task7\bin\System.Web.Mvc.dll
+C:\Denis\Task7\Task7\bin\System.Web.Razor.dll
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.Deployment.dll
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.dll
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.Razor.dll
+C:\Denis\Task7\Task7\bin\System.Web.Razor.xml
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.xml
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.Deployment.xml
+C:\Denis\Task7\Task7\bin\System.Web.Webpages.Razor.xml
+C:\Denis\Task7\Task7\bin\System.Web.Helpers.xml
+C:\Denis\Task7\Task7\bin\System.Web.Mvc.xml
+C:\Denis\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Denis\Task7\Task7\bin\ru\System.Web.Razor.resources.dll
+C:\Denis\Task7\Task7\bin\ru\System.Web.Webpages.resources.dll
+C:\Denis\Task7\Task7\bin\ru\System.Web.Webpages.Deployment.resources.dll
+C:\Denis\Task7\Task7\bin\ru\System.Web.Webpages.Razor.resources.dll
+C:\Denis\Task7\Task7\bin\ru\System.Web.Helpers.resources.dll
+C:\Denis\Task7\Task7\bin\ru\System.Web.Mvc.resources.dll
+C:\Denis\Task7\Task7\obj\Debug\Task7.csproj.AssemblyReference.cache
+C:\Denis\Task7\Task7\obj\Debug\Task7.csproj.CoreCompileInputs.cache
+C:\Denis\Task7\Task7\obj\Debug\Task7.csproj.CopyComplete
+C:\Denis\Task7\Task7\obj\Debug\Task7.dll
+C:\Denis\Task7\Task7\obj\Debug\Task7.pdb
+D:\Загрузки\Task7\Task7\bin\Task7.dll.config
+D:\Загрузки\Task7\Task7\bin\Task7.dll
+D:\Загрузки\Task7\Task7\bin\Task7.pdb
+D:\Загрузки\Task7\Task7\bin\roslyn\csc.exe
+D:\Загрузки\Task7\Task7\bin\roslyn\csc.exe.config
+D:\Загрузки\Task7\Task7\bin\roslyn\csc.rsp
+D:\Загрузки\Task7\Task7\bin\roslyn\csi.exe
+D:\Загрузки\Task7\Task7\bin\roslyn\csi.exe.config
+D:\Загрузки\Task7\Task7\bin\roslyn\csi.rsp
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Загрузки\Task7\Task7\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.AppContext.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Collections.Immutable.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Console.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Globalization.Calendars.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.IO.Compression.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.IO.FileSystem.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Net.Http.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Net.Sockets.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Reflection.Metadata.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.ValueTuple.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Xml.XPath.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Загрузки\Task7\Task7\bin\roslyn\vbc.exe
+D:\Загрузки\Task7\Task7\bin\roslyn\vbc.exe.config
+D:\Загрузки\Task7\Task7\bin\roslyn\vbc.rsp
+D:\Загрузки\Task7\Task7\bin\roslyn\VBCSCompiler.exe
+D:\Загрузки\Task7\Task7\bin\roslyn\VBCSCompiler.exe.config
+D:\Загрузки\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Загрузки\Task7\Task7\bin\Microsoft.Web.Infrastructure.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Helpers.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Mvc.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Razor.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.Deployment.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.Razor.dll
+D:\Загрузки\Task7\Task7\bin\System.Web.Razor.xml
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.xml
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.Deployment.xml
+D:\Загрузки\Task7\Task7\bin\System.Web.Webpages.Razor.xml
+D:\Загрузки\Task7\Task7\bin\System.Web.Helpers.xml
+D:\Загрузки\Task7\Task7\bin\System.Web.Mvc.xml
+D:\Загрузки\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Razor.resources.dll
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Webpages.resources.dll
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Webpages.Deployment.resources.dll
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Webpages.Razor.resources.dll
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Helpers.resources.dll
+D:\Загрузки\Task7\Task7\bin\ru\System.Web.Mvc.resources.dll
+D:\Загрузки\Task7\Task7\obj\Debug\Task7.csproj.AssemblyReference.cache
+D:\Загрузки\Task7\Task7\obj\Debug\Task7.csproj.CoreCompileInputs.cache
+D:\Загрузки\Task7\Task7\obj\Debug\Task7.csproj.CopyComplete
+D:\Загрузки\Task7\Task7\obj\Debug\Task7.dll
+D:\Загрузки\Task7\Task7\obj\Debug\Task7.pdb
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Task7.dll.config
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Task7.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Task7.pdb
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csc.exe
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csc.exe.config
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csc.rsp
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csi.exe
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csi.exe.config
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\csi.rsp
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.AppContext.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Console.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.IO.Compression.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Net.Http.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.ValueTuple.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\vbc.exe
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\vbc.exe.config
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\vbc.rsp
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\VBCSCompiler.exe
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Helpers.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Mvc.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Razor.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.Deployment.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.Razor.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Razor.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.Deployment.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Webpages.Razor.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Helpers.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\System.Web.Mvc.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Razor.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Webpages.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Webpages.Deployment.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Webpages.Razor.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Helpers.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\bin\ru\System.Web.Mvc.resources.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\obj\Debug\Task7.csproj.AssemblyReference.cache
+C:\Users\rusla\Downloads\Task7\Task7\Task7\obj\Debug\Task7.csproj.CoreCompileInputs.cache
+C:\Users\rusla\Downloads\Task7\Task7\Task7\obj\Debug\Task7.csproj.CopyComplete
+C:\Users\rusla\Downloads\Task7\Task7\Task7\obj\Debug\Task7.dll
+C:\Users\rusla\Downloads\Task7\Task7\Task7\obj\Debug\Task7.pdb
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Task7.dll.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Task7.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Task7.pdb
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csc.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csc.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csc.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csi.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csi.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\csi.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.AppContext.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Console.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.IO.Compression.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Net.Http.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.ValueTuple.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\vbc.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\vbc.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\vbc.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\VBCSCompiler.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Helpers.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Mvc.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Razor.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.Deployment.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.Razor.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Razor.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.Deployment.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Webpages.Razor.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Helpers.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\System.Web.Mvc.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Razor.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Webpages.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Webpages.Deployment.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Webpages.Razor.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Helpers.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\bin\ru\System.Web.Mvc.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\obj\Debug\Task7.csproj.AssemblyReference.cache
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\obj\Debug\Task7.csproj.CoreCompileInputs.cache
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\obj\Debug\Task7.csproj.CopyComplete
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\obj\Debug\Task7.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\Furniture store, Task8\Task7\Task7\obj\Debug\Task7.pdb

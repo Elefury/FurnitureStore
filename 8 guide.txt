@@ -1,0 +1,74 @@
+в config-е подключить sql
+
+SQL: 
+
+1)
+
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Заказы](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[IdCust] [int] NULL,
+	[Price] [int] NULL,
+	[DateTime] [datetime] NULL
+) ON [PRIMARY]
+GO
+
+
+
+2)
+
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Заказы по продуктам](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[IdOrder] [int] NULL,
+	[IdProduct] [int] NULL,
+	[Quantity] [int] NULL
+) ON [PRIMARY]
+GO
+
+
+
+3) SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Пользователи](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[IsAdmin] [nvarchar](5) NULL,
+	[Name] [nvarchar](50) NULL,
+	[Surname] [nvarchar](50) NULL,
+	[Patronymic] [nvarchar](50) NULL,
+	[Email] [nvarchar](50) NULL,
+	[Phone] [nvarchar](50) NULL,
+	[Password] [nvarchar](50) NULL
+) ON [PRIMARY]
+GO
+
+
+
+4) SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Список товаров](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[Title] [nvarchar](50) NULL,
+	[Description] [nvarchar](50) NULL,
+	[Price] [int] NULL,
+	[Quantity] [int] NULL
+) ON [PRIMARY]
+GO

@@ -1,0 +1,67 @@
+﻿@model Task7.Models.Product
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Menu</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <link href="~/Content/MenuStyles.css" rel="stylesheet" />
+    <style>
+        .panel-body {
+            background: radial-gradient(100% 2500% at 0.25% 100%, #00D1FF 0%, #CFFFFF 51.85%, #00D1FF 100%);
+        }
+        .product-body {
+            background: #CAE9ED;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <u1>
+            @foreach (var pr in TempData["products"] as List<Task7.Models.Product>)
+            {
+            <div class="maindiv">
+
+                <div class="panel-body">@pr.Title</div>
+                
+                <div class="product-body">
+                    <br />
+                    <div>Описание товара: @pr.Description</div>
+                    <div>Стоимость: @pr.Price руб.</div>
+                    <div id="@pr.Id.ToString()">Имеется в наличии: @pr.Quantity</div>
+                    <div id="bestbook"></div>
+                    <br />
+                    <div class="add-remove">
+                        <div class="redsquare text-center">
+                            @Ajax.ActionLink("-", "Two", new { id = @pr.Id }, new AjaxOptions { UpdateTargetId = @pr.Id.ToString() })
+                        </div>
+                        <div class="greensquare text-center">
+                            @Ajax.ActionLink("+", "One", new { id = @pr.Id }, new AjaxOptions { UpdateTargetId = @pr.Id.ToString() })
+                        </div>
+                    </div>
+                    <br />
+                </div>
+            </div>
+                <br />
+            }
+        </u1>
+        
+        <div class="btn btn-success">@Html.ActionLink("Личный кабинет", "Page")</div>
+        <div class="btn btn-success">@Html.ActionLink("Корзина товаров", "Basket")</div>
+    </div>
+</body>
+</html>
+
+
+<script src="~/Scripts/jquery-3.6.4.js"></script>
+<script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+<script src="~/Scripts/jquery.validate.unobtrusive.js"></script>

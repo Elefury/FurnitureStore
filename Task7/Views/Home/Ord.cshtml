@@ -1,0 +1,62 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Menu</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <style>
+        body {
+            background: #f1f1f1;
+        }
+
+        .maindiv {
+            border: 3px solid #000;
+        }
+
+        .btn a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <u1>
+            @foreach (var pr in Session["orders"] as List<Task7.Models.Order>)
+            {
+            <div class="maindiv">
+
+                <div class="panel-body">Номер заказчика: @pr.IdCust</div>
+
+                <div>Общая сумма заказа: @pr.Price руб.</div>
+                <br />
+                
+                @for (int i = 0; i < pr.orders.Count; i++)
+                {
+                    <div>@pr.orders[i].Title (@pr.orders[i].Quantity шт.)</div>
+                }
+
+
+            </div>
+                <br />
+            }
+        </u1>
+
+        <div class="btn btn-success">@Html.ActionLink("Вернуться в личный кабинет", "Page")</div>
+        
+    </div>
+</body>
+</html>
+
+
+<script src="~/Scripts/jquery-3.6.4.js"></script>
+<script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+<script src="~/Scripts/jquery.validate.unobtrusive.js"></script>

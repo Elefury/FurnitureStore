@@ -1,0 +1,76 @@
+﻿@model Task7.Models.Product
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Menu</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <style>
+        body {
+            background: #f1f1f1;
+        }
+
+        .maindiv {
+            border: 3px solid #000;
+        }
+
+        .btn a {
+            color: white;
+            text-decoration: none;
+        }
+
+        
+        .panel-body {
+            background: radial-gradient(100% 2500% at 0.25% 100%, #00D1FF 0%, #CFFFFF 51.85%, #00D1FF 100%);
+        }
+
+        .product-body {
+            background: #CAE9ED;
+        }
+        .h5 {
+            color: darkgreen;
+        }
+    
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+
+        </div>
+        <u1>
+            @foreach (var pr in Session["basket"] as List<Task7.Models.Product>)
+            {
+            <div class="maindiv">
+
+                <div class="panel-body">Название товара: @pr.Title</div>
+                <div class="product-body">
+                    <div>Стоимость за одну позицию: @pr.Price</div>
+                    <div id="@pr.Id.ToString()">Позиций к приобретению: @pr.Quantity</div>
+                </div>
+                </div>
+                <br />
+                }
+</u1>
+        
+        <h5>Итого к оплате: @Session["price"].ToString() руб.</h5>
+
+        <br/>
+        <div class="btn btn-success">@Html.ActionLink("Вернуться к выбору товаров", "Menu")</div>
+        <div class="btn btn-success">@Html.ActionLink("Оплатить выбранные товары", "Thanks")</div>
+    </div>
+</body>
+</html>
+
+
+<script src="~/Scripts/jquery-3.6.4.js"></script>
+<script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+<script src="~/Scripts/jquery.validate.unobtrusive.js"></script>

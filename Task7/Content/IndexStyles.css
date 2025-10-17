@@ -1,0 +1,84 @@
+﻿
+.butn a {
+    color: #470044;
+    text-decoration: none;
+}
+
+.header {
+    border-bottom: solid;
+    border-color: #470044;
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+    flex-direction: row;
+    background: rgba(114, 113, 113, 0.80);
+    margin-bottom: 100px;
+}
+
+.logo {
+    width: 245px;
+    height: 80px;
+    padding-top: 10px;
+    padding-bottom: 13px;
+    padding-left: 10px;
+    display: flex;
+}
+
+.bglogo {
+    width: 100%;
+    height: 100%;
+    background-image: url("../Full_Compass_Logo.png");
+    background-position: center left;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+}
+
+.buttons {
+    width: 50%;
+    padding-top: 5px;
+    padding-bottom: 13px;
+    padding-right: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+}
+
+.butn {
+    overflow: hidden;
+    width: 120px;
+    height: 40px;
+    background-color: #D6D8FF;
+    border-radius: 3px;
+    border: 2px solid #470044;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: silver;
+    text-shadow: 2px 0 black, -2px 0 black, 0 2px black, 0 -2px black, 1px 1px black, -1px -1px black, 1px -1px black, -1px 1px black;
+}
+
+body {
+    background-image: url("../banner.jpg");
+    background-size: cover;
+    background-repeat: repeat;
+}
+
+.preview {
+    position: absolute;
+    width: 100%;
+    height: 360px;
+    border-bottom: solid;
+    border-top: solid;
+    border-color: #470044;
+    background: rgba(114, 113, 113, 0.50);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

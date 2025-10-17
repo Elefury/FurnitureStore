@@ -1,0 +1,64 @@
+﻿@model Task7.Models.User
+
+@{
+    
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Page</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <style>
+        .btn a {
+            color: white;
+            text-decoration: none;
+        }
+
+        body {
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="text-center">
+        <h1>Страница пользователя @Model.Name</h1>
+        <br />
+        <div>ФИО:</div><div> @Model.Surname @Model.Name @Model.Patronymic</div>
+        <br />
+        <div>
+            Роль: @if (Session["IsAdmin"].ToString() == "True")
+            {
+                <div>Администратор</div>
+            }
+            else
+            {
+                <div>Пользователь</div>
+            }
+        </div>
+
+        <br />
+        <div>Email:</div><div> @Model.Email</div>
+        <br />
+
+        <div>Телефон:</div><div> @Model.Phone</div>
+        <br />
+        <br />
+        @if (Session["IsAdmin"].ToString() == "True")
+        {
+            <div class="btn btn-success">@Html.ActionLink("Редактировать товары", "Admin")</div>
+        }
+
+        @if (Session["IsAdmin"].ToString() == "True")
+        {
+            <div class="btn btn-success">@Html.ActionLink("Просмотреть заказы", "Ord")</div>
+        }
+
+        <div class="btn btn-success">@Html.ActionLink("Перейти к магазину", "Menu")</div>
+    </div>
+</body>
+</html>

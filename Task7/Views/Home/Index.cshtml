@@ -1,0 +1,47 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <link href="~/Content/IndexStyles.css" rel="stylesheet" />
+    
+</head>
+<body>
+    <div>
+        <div class="header">
+
+            <div class="logo">
+                <div class="bglogo"> </div>
+            </div>
+            <div class="buttons">
+                <div>
+                    <div class="butn btn">
+                        @Html.ActionLink("Вход", "Login")
+                    </div>
+                </div>
+
+                <div>
+                    <div class="butn btn">
+                        @Html.ActionLink("Регистрация", "RsvpForm")
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br />
+        <div class="preview">
+
+            <h1> Welcome to</h1>
+            <h1>FURNITURE SHOP</h1>
+
+        </div>
+    </div>
+</body>
+</html>

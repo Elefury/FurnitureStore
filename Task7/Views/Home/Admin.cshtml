@@ -1,0 +1,64 @@
+﻿@model Task7.Models.Product
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Admin</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <style>
+        body {
+            background: #f1f1f1;
+        }
+
+        .maindiv {
+            border: 3px solid #000;
+        }
+
+        .btn a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <u1>
+            @foreach (var pr in Session["aproducts"] as List<Task7.Models.Product>)
+            {
+            <div class="maindiv">
+
+                <div class="panel-body">@pr.Title</div>
+
+                <div>Описание товара: @pr.Description</div>
+                <div>Стоимость: @pr.Price</div>
+                <div id="@pr.Id.ToString()">Имеется в наличии: @pr.Quantity</div>
+                <div id="bestbook"></div>
+                <div>
+                    @Ajax.ActionLink("Добавить", "Two1", new { id = @pr.Id }, new AjaxOptions { UpdateTargetId = @pr.Id.ToString() })
+                </div>
+                <div>
+                    @Ajax.ActionLink("Удалить", "One1", new { id = @pr.Id }, new AjaxOptions { UpdateTargetId = @pr.Id.ToString() })
+                </div>
+
+            </div>
+                <br />
+            }
+        </u1>
+        <div class="btn btn-success">@Html.ActionLink("Добавить новый товар", "Add")</div>
+        <div class="btn btn-success">@Html.ActionLink("Завершить редактирование", "Page")</div>
+    </div>
+</body>
+</html>
+
+
+<script src="~/Scripts/jquery-3.6.4.js"></script>
+<script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+<script src="~/Scripts/jquery.validate.unobtrusive.js"></script>
